@@ -729,3 +729,15 @@
 2026-12-03 21:26:49 | INFO     | Tabla limpia: 64,908 filas, 22 plazas, 85.5% confiables
 2026-12-03 21:26:49 | INFO     | Métricas en reports/metricas.json
 2026-12-03 21:26:49 | INFO     | Pipeline completado sin novedades
+2026-12-04 10:59:11 | INFO     | Pipeline SIPSA — procesando 5 fecha(s)
+2026-12-04 10:59:11 | INFO     | Histórico: 64,908 filas hasta 2026-12-03
+2026-12-04 10:59:12 | WARNING  | 2026-12-04: sin publicación en día hábil no festivo
+2026-12-04 10:59:12 | INFO     | Extraídas 1,400 filas de 4 día(s)
+2026-12-04 10:59:12 | INFO     | control 'esquema': OK
+2026-12-04 10:59:12 | INFO     | control 'volumen': OK
+2026-12-04 10:59:12 | INFO     | control 'vocabulario': OK
+2026-12-04 10:59:12 | INFO     | control 'rango': OK
+2026-12-04 10:59:12 | INFO     | control 'duplicados': OK
+2026-12-04 10:59:12 | INFO     | Tabla limpia: 64,908 filas, 22 plazas, 85.5% confiables
+2026-12-04 10:59:12 | INFO     | Métricas en reports/metricas.json
+2026-12-04 10:59:12 | INFO     | Pipeline completado sin novedades
