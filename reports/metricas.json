@@ -1,5 +1,5 @@
 {
-  "ejecutado_en": "2026-12-04T10:59:12",
+  "ejecutado_en": "2026-12-05T03:30:35",
   "fechas_procesadas": [
     "2026-11-30",
     "2026-12-01",
@@ -7,15 +7,13 @@
     "2026-12-03",
     "2026-12-04"
   ],
-  "filas_nuevas": 1400,
-  "filas_totales": 64908,
+  "filas_nuevas": 1824,
+  "filas_totales": 65332,
   "plazas": 22,
   "productos": 36,
-  "ultima_fecha": "2026-12-03",
-  "pct_confiables": 85.53,
+  "ultima_fecha": "2026-12-04",
+  "pct_confiables": 85.56,
   "controles_ok": true,
   "problemas": [],
-  "dias_habiles_sin_datos": [
-    "2026-12-04"
-  ]
+  "dias_habiles_sin_datos": []
 }
