@@ -1,13 +1,13 @@
 {
-  "ejecutado_en": "2026-12-08T07:31:10",
+  "ejecutado_en": "2026-12-09T06:34:27",
   "fechas_procesadas": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
-  "filas_nuevas": 1511,
+  "filas_nuevas": 1201,
   "filas_totales": 65710,
   "plazas": 22,
   "productos": 36,
@@ -15,5 +15,7 @@
   "pct_confiables": 85.55,
   "controles_ok": true,
   "problemas": [],
-  "dias_habiles_sin_datos": []
+  "dias_habiles_sin_datos": [
+    "2026-12-09"
+  ]
 }
