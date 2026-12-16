@@ -1,23 +1,21 @@
 {
-  "ejecutado_en": "2026-12-15T15:58:38",
+  "ejecutado_en": "2026-12-16T09:45:15",
   "fechas_procesadas": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
-  "filas_nuevas": 1411,
-  "filas_totales": 67121,
+  "filas_nuevas": 1519,
+  "filas_totales": 67436,
   "plazas": 22,
   "productos": 36,
-  "ultima_fecha": "2026-12-14",
-  "pct_confiables": 85.52,
-  "controles_ok": false,
-  "problemas": [
-    "volumen: 2026-12-09: 207 filas, se esperaban ~310 para ese día de la semana (33% de desvío)"
-  ],
+  "ultima_fecha": "2026-12-15",
+  "pct_confiables": 85.51,
+  "controles_ok": true,
+  "problemas": [],
   "dias_habiles_sin_datos": [
-    "2026-12-15"
+    "2026-12-16"
   ]
 }
