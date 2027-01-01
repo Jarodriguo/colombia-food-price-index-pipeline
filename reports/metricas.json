@@ -1,22 +1,21 @@
 {
-  "ejecutado_en": "2026-12-31T02:23:10",
+  "ejecutado_en": "2027-01-01T02:35:13",
   "fechas_procesadas": [
-    "2026-12-25",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
-  "filas_nuevas": 680,
-  "filas_totales": 70667,
+  "filas_nuevas": 1375,
+  "filas_totales": 71362,
   "plazas": 22,
   "productos": 36,
-  "ultima_fecha": "2026-12-29",
-  "pct_confiables": 85.54,
+  "ultima_fecha": "2026-12-31",
+  "pct_confiables": 85.55,
   "controles_ok": true,
   "problemas": [],
   "dias_habiles_sin_datos": [
-    "2026-12-30",
-    "2026-12-31"
+    "2027-01-01"
   ]
 }
